@@ -12,6 +12,7 @@ Backlog:
 ###Problem - Attribute same name but different values
 
 everyone shall get familiar with data (or at least try to plot/stats)
+
 everyone suggest at least one algorithm to reduce feature (with explanation)
 
 ##Phase 2
