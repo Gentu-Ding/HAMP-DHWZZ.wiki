@@ -7,6 +7,7 @@ WEEK 1
 ###Outliers + plotting 
 ###Scatter 
 ###Histogram
+asdsdasdjfad
 ###Github ( I’m currently working on the GitHub part -Weilun)
 ###Problem - Attribute same name but different values
 
