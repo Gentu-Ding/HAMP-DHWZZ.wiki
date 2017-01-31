@@ -13,3 +13,10 @@ Pearson Correlation
 Mutual Information
 
 Recursive Partitioning, (Child purity increasing)
+
+By Thursday:
+Tell what we have done.
+Explain the reason for train/test split:
+reason behind train/test ratio
+random class sampling
+random sampling for different people
