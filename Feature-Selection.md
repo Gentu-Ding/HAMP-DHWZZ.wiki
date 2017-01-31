@@ -1,4 +1,4 @@
-1. Start Simple
+Start Simple
 Wrapper Methods: Variable importance (random forest run several times)
 Filter Methods: Step-wise elimination or addition
 Embedded Models: Regularization
@@ -12,4 +12,4 @@ Univariate Filtering:
 Pearson Correlation
 Mutual Information
 
-Recursive Partition (Child purity increasing)
+Recursive Partitioning, (Child purity increasing)
