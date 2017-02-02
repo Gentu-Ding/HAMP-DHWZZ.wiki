@@ -21,11 +21,16 @@ feature selection -- a combination of RFECV, Random Forest, and Greedy Method is
 #WEEK 2
 
 Reference (introduction): Roger
+
 Confusion matrix and Viz: Ning
+
 Description feature select: Weilun
+
 Business, meaning of selected features: Eric. See github random forest paper
+
 EDA visualization, data analysis report template: Sam
-Model performance: Toby  
+
+Conclusion: Toby  
 
 
 
