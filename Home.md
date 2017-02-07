@@ -35,12 +35,13 @@ Business, meaning of selected features:  Li Hsin
 
   I use RandomForestRegressor(n_estimators=100) on test data to test the hypothesis explained above. 
 
-1.	Using fBodyAccJerkMag-std()(jerk signal) + tBodyAccMag-mad() (movement signal) can get 0.818 accuracy. For more precision, we add extra xyz position signal to gain accuracy. The two more extra features: tGravityAcc-min(), angle(Y,gravityMean) yield overall accuracy on test set=0.933 accuracy.
+1.	Using **fBodyAccJerkMag-std()**(jerk signal) + **tBodyAccMag-mad()** (movement signal) can get 0.818 accuracy. For more precision, we add extra xyz position signal to gain accuracy. The two more extra features: tGravityAcc-min(), angle(Y,gravityMean) yield overall accuracy on test set=0.933 accuracy.
 
-2.	Using tBodyAccJerkMag-sma() (jerk signal) + tBodyAcc-max() (movement signal) can get 0.83 accuracy. Additional features: tGravityAcc-min()-X, tGravityAcc-min()-Y, angle(Z,gravityMean) added to give the overall accuracy 0.933.
+2.	Using **tBodyAccJerkMag-sma()** (jerk signal) + **tBodyAcc-max()** (movement signal) can get 0.83 accuracy. Additional features: tGravityAcc-min()-X, tGravityAcc-min()-Y, angle(Z,gravityMean) added to give the overall accuracy 0.933.
 
-3.	sing fBodyAccJerk-bandsEnergy()-1,24 (jerk signal) + fBodyAccMag-std() can get 0.82 accuracy. Additional features: tGravityAcc-min()-X, angle(Y,gravityMean), tBodyAccJerk-max()-X added to give the overall accuracy 0.94.
-**By Li Hsin Cheng**
+3.	sing **fBodyAccJerk-bandsEnergy()-1,24** (jerk signal) + **fBodyAccMag-std()** can get 0.82 accuracy. Additional features: tGravityAcc-min()-X, angle(Y,gravityMean), tBodyAccJerk-max()-X added to give the overall accuracy 0.94.
+
+--By **Li Hsin Cheng**
 
 EDA visualization, data analysis report template: Sam
 
