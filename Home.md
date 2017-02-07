@@ -26,9 +26,8 @@ Confusion matrix and Viz: Ning
 
 Description feature select: Weilun
 
-Business, meaning of selected features:  Li Hsin 
+**Business, meaning of selected features:**  Li Hsin 
 **Analysis and Results:**
-
   We are trying to classify 6 different scenarios, namely walking, walking upstairs, walking downstairs, sitting, standing and laying, we want to find the most important factors that can discern the six actions. Accelerator and gyroscope have similar purpose of measuring position and action of an identity, however, they tract different physical signals. Accelerator tracks the sudden movement of a subject while gyroscope indicates the rotational status. It can be clear that the six movements (walking, walking downstairs, walking upstairs, sitting, standing and laying) have little to do with gravitation and rotation, so the gyroscope records produce little contribution to this classification problem. Only the accelerator results would be considered.
 
   The most related features that relates to the six scenarios is jerk signal, the rate of change of acceleration, that characterizes the body movement. For example, when you stand, there is a precursor signal of change of acceleration to z direction followed by no change if acceleration. Some combination of jerk signal and movement signal can approximately classify the six classes. For example, some quick change in acceleration in z direction (jerk signal) followed by no movement (some movement signal) can characterize ‘standing’, and same for the rest of the classes.
