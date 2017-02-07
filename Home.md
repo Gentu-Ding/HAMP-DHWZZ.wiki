@@ -24,6 +24,8 @@ Reference (introduction): Roger
 
 Confusion matrix and Viz: Ning
 
+Confusion matrix codes done.
+
 Description feature select: Weilun
 
 **Business, meaning of selected features:**  
